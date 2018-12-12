@@ -1,4 +1,4 @@
-Welcome to the voting-robot-movement wiki!
+# Welcome to the voting-robot-movement wiki!
 
 This is web server which allows to control robot using voting system.
 
