@@ -2,6 +2,6 @@
 
 This is web server which allows to control robot using voting system.
 
-Instructions on how to run it on a phone:
+Instructions on how to run it on a phone:[Here](https://github.com/hAckdamDys/voting-robot-movement/wiki/Phone-setup)
 
 Instructions for robot to use votes:
