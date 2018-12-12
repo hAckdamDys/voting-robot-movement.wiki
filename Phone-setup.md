@@ -14,5 +14,5 @@ go get -u -v github.com/hAckdamDys/voting-robot-movement
 
 3. Now in order to start web server you need to open termux and run server:
 ```console
-cd /data/data/com.termux/files/home/go/src/github.com/hAckdamDys/voting-robot-movement
+cd ~/go/src/github.com/hAckdamDys/voting-robot-movement
 ```
