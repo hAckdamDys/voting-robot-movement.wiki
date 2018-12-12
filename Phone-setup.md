@@ -10,4 +10,4 @@ pkg install git
 pkg install golang
 ```
 
-3. 
+3. go get -u -v github.com/hAckdamDys/voting-robot-movement
