@@ -15,4 +15,20 @@ go get -u -v github.com/hAckdamDys/voting-robot-movement
 3. Now in order to start web server you need to open termux and run server:
 ```console
 cd ~/go/src/github.com/hAckdamDys/voting-robot-movement
+go run main.go
+```
+
+4. You can tweak your voting server with these parameters
+* port=_what port webserver should run on_
+* method=_one method from below_
+* * avg -> default method -> changes votes to (left wheel|right wheel) speed, for example left vote = (-1|1) speed
+* * * left = (-1|1), right = (1|-1)
+* * * forward = (1|1) , backward = (-1|-1)
+* * * idle/break -> (+1 towards 0 value | +1 towards 0 value)
+* * single -> most voted movement is choosen
+* wait=_how many miliseconds between reset/decrease of votes_
+* multspeed=__
+* Example command with parameters
+```console
+go run main.go
 ```
