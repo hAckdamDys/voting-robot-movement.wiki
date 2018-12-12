@@ -16,5 +16,3 @@ go get -u -v github.com/hAckdamDys/voting-robot-movement
 ```console
 cd /data/data/com.termux/files/home/go/src/github.com/hAckdamDys/voting-robot-movement
 ```
-
-```
