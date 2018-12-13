@@ -21,14 +21,14 @@ Ip address should appear in the top left corner. When using Android as a hotspot
 
 ** Copy robot steering program onto the robot
 Easiest way to copy files is by far via ssh. When on Windows try using [[https://winscp.net/eng/download.php][Winscp]], Linux and MacOS should stick to scp command.
-Default login is 'robot', password 'maker'. You can change it later.
+Default login is 'robot', password 'maker'. You can change it later if you so desire.
 
 #+BEGIN_SRC sh
   # Copy using scp command (assuming you are in voting-robot-movement directory)
   scp ./robot/* robot@192.168.44.{number}:/home/robot/
 #+END_SRC
 
-Make sure that address is visible from device your copying from!
+Make sure that address is visible from device you're copying from!
 ** Start program
 Both programs assume that Lego Mindstorms Large Motor is connected to port 'A' and 'B'. 
 It does not matter if it's nxt or ev3 motor.
