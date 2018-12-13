@@ -36,6 +36,14 @@ go run main.go
 ```console
 go run main.go
 ```
-5. When your web server is on and your port is not blocked by any firewall:
+5. Setup your environment:
+* either your robot joins the same network on wifi where your phone runs webpage
+* or you share hotspot from your phone and let others join it and [share bluetooth network](https://smallbusiness.chron.com/share-internet-bluetooth-58494.html) to robot if he cannot connect to your hotspot other way
+
+6. When your web server is on and your port is not blocked by any firewall:
 * voters can vote on http://\<your address\>:\<your port\>
 * your robot can get commands on http://\<your address\>:\<your port\>/getCommand
+
+7. Common problems:
+* if you can't see voting page on http://\<your address\>:\<your port\> make sure firewall doesn't block it and your voters are on the same network
+* if your robot can't see commands on getCommand make sure they are inside same network, you use good ip address and port, and firewall doesn't block it
