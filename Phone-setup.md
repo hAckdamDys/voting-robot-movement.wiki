@@ -36,4 +36,6 @@ go run main.go
 ```console
 go run main.go
 ```
-5. When your web server is on your robot can get commands via http://<your address>:<your port>/getCommand
+5. When your web server is on and your port is not blocked by any firewall:
+* voters can vote on http://<your address>:<your port>
+* your robot can get commands on http://<your address>:<your port>/getCommand
