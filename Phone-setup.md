@@ -15,7 +15,7 @@ go get -u -v github.com/hAckdamDys/voting-robot-movement
 3. Now in order to start web server you need to open termux and run server:
 ```console
 cd ~/go/src/github.com/hAckdamDys/voting-robot-movement
-go run main.go
+go run main/main.go
 ```
 
 4. You can tweak your voting server with these parameters
@@ -34,7 +34,7 @@ go run main.go
 * * multbrake=_idle/brake become (+multbrake towards 0 value | +multbrake towards 0 value)_
 * Example command with all parameters
 ```console
-go run main.go --port=80 --method=avg --wait=3000 --steploss=30 --multspeed=20 --multsteer=30 --multbrake=50
+go run main/main.go --port=80 --method=avg --wait=3000 --steploss=30 --multspeed=20 --multsteer=30 --multbrake=50
 ```
 5. Setup your environment:
 * either your robot joins the same network on wifi where your phone runs webpage
@@ -49,5 +49,6 @@ go run main.go --port=80 --method=avg --wait=3000 --steploss=30 --multspeed=20 -
 * if your robot can't see commands on getCommand make sure they are inside same network, you use good ip address and port, and firewall doesn't block it
 
 8. Experimental:
+* go run experimental/main.go
 * addr/getCommand is now refreshed during every vote
 * every (wait) miliseconds steploss amount of votes are multiplied by mult values for appropriate kind
