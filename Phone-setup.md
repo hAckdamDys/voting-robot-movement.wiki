@@ -37,5 +37,5 @@ go run main.go
 go run main.go
 ```
 5. When your web server is on and your port is not blocked by any firewall:
-* voters can vote on http://<your address>:<your port>
-* your robot can get commands on http://<your address>:<your port>/getCommand
+* voters can vote on http://\<your address\>:\<your port\>
+* your robot can get commands on http://\<your address\>:\<your port\>/getCommand
