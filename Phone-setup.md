@@ -47,3 +47,7 @@ go run main.go --port=80 --method=avg --wait=3000 --steploss=30 --multspeed=20 -
 7. Common problems:
 * if you can't see voting page on http://\<your address\>:\<your port\> make sure firewall doesn't block it and your voters are on the same network
 * if your robot can't see commands on getCommand make sure they are inside same network, you use good ip address and port, and firewall doesn't block it
+
+8. Experimental:
+* addr/getCommand is now refreshed during every vote
+* every (wait) miliseconds steploss amount of votes are multiplied by mult values for each kind
