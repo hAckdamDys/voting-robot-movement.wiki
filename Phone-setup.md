@@ -22,12 +22,16 @@ go run main.go
 * port=_what port webserver should run on_
 * method=_one method from below_
 * * avg -> default method -> changes votes to (left wheel|right wheel) speed, for example left vote = (-1|1) speed
-* * * left = (-1|1), right = (1|-1)
 * * * forward = (1|1) , backward = (-1|-1)
-* * * idle/break -> (+1 towards 0 value | +1 towards 0 value)
+* * * left = (-1|1), right = (1|-1)
+* * * idle/break = (+1 towards 0 value | +1 towards 0 value)
 * * single -> most voted movement is choosen
 * wait=_how many miliseconds between reset/decrease of votes_
-* multspeed=__
+* steploss=_how many votes decreases per every wait period_
+* Multiplication for avg method votes:
+* * multspeed=_forward,backward votes become (multspeed|multspeed) (-multspeed|-multspeed)_
+* * multsteer=_left,right votes become (-multsteer|multsteer) (multsteer|-multsteer)_
+* * multbrake=_idle/break become (+multbreak towards 0 value | +multbreak towards 0 value)_
 * Example command with parameters
 ```console
 go run main.go
