@@ -50,4 +50,4 @@ go run main.go --port=80 --method=avg --wait=3000 --steploss=30 --multspeed=20 -
 
 8. Experimental:
 * addr/getCommand is now refreshed during every vote
-* every (wait) miliseconds steploss amount of votes are multiplied by mult values for each kind
+* every (wait) miliseconds steploss amount of votes are multiplied by mult values for appropriate kind
