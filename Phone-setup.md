@@ -19,19 +19,19 @@ go run main/main.go
 ```
 
 4. You can tweak your voting server with these parameters
-* port=_what port webserver should run on, default 8080_
-* method=_one method from below_
-* * avg -> default method -> changes votes to (left wheel|right wheel) speed, for example left vote = (-1|1) speed
+* **port**=_what port webserver should run on, default 8080_
+* **method**=_one method from below_
+* * avg -> default method -> changes votes to (left wheel power|right wheel power) speed, for example left vote = (-1|1) speed
 * * * forward = (1|1) , backward = (-1|-1)
 * * * left = (-1|1), right = (1|-1)
 * * * idle/brake = (+1 towards 0 value | +1 towards 0 value)
 * * single -> most voted movement is choosen
-* wait=_how many miliseconds between reset/decrease of votes, default 2000_
-* steploss=_how many votes decreases per every wait period, default 10_
+* **wait**=_how many miliseconds between reset/decrease of votes, default 2000_
+* **steploss**=_how many votes decreases per every wait period, default 10_
 * Multiplication for avg method votes, default 1:
-* * multspeed=_forward,backward votes become (multspeed|multspeed) (-multspeed|-multspeed)_
-* * multsteer=_left,right votes become (-multsteer|multsteer) (multsteer|-multsteer)_
-* * multbrake=_idle/brake become (+multbrake towards 0 value | +multbrake towards 0 value)_
+* * **multspeed**=_forward,backward votes become (multspeed|multspeed) (-multspeed|-multspeed)_
+* * **multsteer**=_left,right votes become (-multsteer|multsteer) (multsteer|-multsteer)_
+* * **multbrake**=_idle/brake become (+multbrake towards 0 value | +multbrake towards 0 value)_
 * Example command with all parameters
 ```console
 go run main/main.go --port=80 --method=avg --wait=3000 --steploss=30 --multspeed=20 --multsteer=30 --multbrake=50
