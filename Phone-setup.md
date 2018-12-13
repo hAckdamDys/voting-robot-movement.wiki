@@ -9,7 +9,7 @@ This tutorial does **not** need phone to be rooted :)
 pkg install git
 pkg install golang
 export GOPATH=/data/data/com.termux/files/home/go
-go get -u -v github.com/hAckdamDys/voting-robot-movement/main
+go get -u -v github.com/hAckdamDys/voting-robot-movement
 ```
 
 3. Now in order to start web server you need to open termux and run server:
