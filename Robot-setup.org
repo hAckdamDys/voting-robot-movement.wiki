@@ -1,0 +1,43 @@
+* How to setup Lego Mindstorms Ev3 robot
+** Install ev3dev on your robot
+To install ev3dev follow this steps:
+- aquire [[https://www.ev3dev.org/docs/getting-started/#step-1-download-the-latest-ev3dev-image-file][ev3dev]] image
+- flash image:
+  - [[https://www.ev3dev.org/docs/tutorials/writing-sd-card-image-linux-command-line/][linux command line]]
+  - [[https://www.ev3dev.org/docs/getting-started/#step-2-flash-the-sd-card][windows gui]] 
+- start [[https://www.ev3dev.org/docs/getting-started/#step-4-boot-ev3dev][ev3dev]]
+
+** Setup internet connection
+- First setup bluetooth tethering on your android phone,
+- On your ev3 (using brickman gui) do:
+  + navigate to 'Wireless and Networks'
+  + choose 'Bluetooth'
+  + Mark 'Powered' and 'Visible'
+  + Start scan and choose your Android device, then pair both devices
+  + Click on 'Network Connection'
+  + Choose 'Connect'
+
+Ip address should appear in the top left corner. When using Android as a hotspot it should read: 192.168.44.{number}.
+
+** Copy robot steering program onto the robot
+Easiest way to copy files is by far via ssh. When on Windows try using [[https://winscp.net/eng/download.php][Winscp]], Linux and MacOS should stick to scp command.
+Default login is 'robot', password 'maker'. You can change it later.
+
+#+BEGIN_SRC sh
+  # Copy using scp command (assuming you are in voting-robot-movement directory)
+  scp ./robot/* robot@192.168.44.{number}:/home/robot/
+#+END_SRC
+
+Make sure that address is visible from device your copying from!
+** Start program
+Both programs assume that Lego Mindstorms Large Motor is connected to port 'A' and 'B'. 
+It does not matter if it's nxt or ev3 motor.
+
+Navigate to 'File Browser', this should take you to '/home/robot'. From then simply choose 
+either program, they both work the same. If controls appear to be inverted then stop programs by 
+clicking 'Return' button on ev3 and try the other one. 
+
+If robot losses connection to application started on your android hotspot, it will stop and print 
+that connection is lost.
+
+Currently only avg method is supported by robot program. 
