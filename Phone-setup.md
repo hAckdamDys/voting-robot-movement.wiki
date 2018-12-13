@@ -32,9 +32,9 @@ go run main.go
 * * multspeed=_forward,backward votes become (multspeed|multspeed) (-multspeed|-multspeed)_
 * * multsteer=_left,right votes become (-multsteer|multsteer) (multsteer|-multsteer)_
 * * multbrake=_idle/break become (+multbreak towards 0 value | +multbreak towards 0 value)_
-* Example command with parameters
+* Example command with all parameters
 ```console
-go run main.go
+go run main.go --port=80 --method=avg --wait=3000 --steploss=30 --multspeed=20 --multsteer=30 --multbreak=50
 ```
 5. Setup your environment:
 * either your robot joins the same network on wifi where your phone runs webpage
