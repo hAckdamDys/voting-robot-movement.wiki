@@ -24,17 +24,17 @@ go run main.go
 * * avg -> default method -> changes votes to (left wheel|right wheel) speed, for example left vote = (-1|1) speed
 * * * forward = (1|1) , backward = (-1|-1)
 * * * left = (-1|1), right = (1|-1)
-* * * idle/break = (+1 towards 0 value | +1 towards 0 value)
+* * * idle/brake = (+1 towards 0 value | +1 towards 0 value)
 * * single -> most voted movement is choosen
 * wait=_how many miliseconds between reset/decrease of votes, default 2000_
 * steploss=_how many votes decreases per every wait period, default 10_
 * Multiplication for avg method votes, default 1:
 * * multspeed=_forward,backward votes become (multspeed|multspeed) (-multspeed|-multspeed)_
 * * multsteer=_left,right votes become (-multsteer|multsteer) (multsteer|-multsteer)_
-* * multbrake=_idle/break become (+multbreak towards 0 value | +multbreak towards 0 value)_
+* * multbrake=_idle/brake become (+multbrake towards 0 value | +multbrake towards 0 value)_
 * Example command with all parameters
 ```console
-go run main.go --port=80 --method=avg --wait=3000 --steploss=30 --multspeed=20 --multsteer=30 --multbreak=50
+go run main.go --port=80 --method=avg --wait=3000 --steploss=30 --multspeed=20 --multsteer=30 --multbrake=50
 ```
 5. Setup your environment:
 * either your robot joins the same network on wifi where your phone runs webpage
